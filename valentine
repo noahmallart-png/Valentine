@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Question très importante 💘</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 15px 25px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+      font-size: 18px;
+    }
+
+    #no {
+      background-color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Veux-tu être ma Valentine ? 💖</h1>
+    <button id="yes">OUI 😍</button>
+    <button id="no">Non 😅</button>
+  </div>
+
+  <script>
+    const yesButton = document.getElementById("yes");
+    const noButton = document.getElementById("no");
+
+    let scale = 1;
+
+    noButton.addEventListener("click", () => {
+      scale += 0.3;
+      yesButton.style.transform = `scale(${scale})`;
+    });
+
+    yesButton.addEventListener("click", () => {
+      document.body.innerHTML = `
+        <div style="
+          font-family: Arial;
+          background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+          height: 100vh;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          text-align: center;">
+          <h1>Lesgooooo<br>En pétar️d</h1>
+        </div>
+      `;
+    });
+  </script>
+
+</body>
+</html>
